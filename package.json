@@ -1,0 +1,12 @@
+{
+  "name": "hoc-phi-casa",
+  "private": true,
+  "description": "Phần mềm tính và theo dõi học phí – Trường mầm non Casa dei Bambini",
+  "scripts": {
+    "test:engine": "node tests/kiem-thu-engine.js",
+    "test:giao-dien": "node tests/kiem-thu-giao-dien.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.0.0"
+  }
+}

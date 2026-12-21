@@ -1,0 +1,8 @@
+node_modules/
+# Không bao giờ đưa dữ liệu thật lên kho
+du-lieu/
+backup/
+*.backup.json
+export-*.json
+seed-*.json
+.env
